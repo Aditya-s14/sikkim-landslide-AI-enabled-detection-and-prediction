@@ -1,0 +1,9 @@
+streamlit>=1.25.0
+streamlit-extras
+folium
+pydeck
+pandas
+numpy 
+streamlit-folium 
+plotly 
+feedparser 
